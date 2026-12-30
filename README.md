@@ -1,5 +1,7 @@
 # Air Quality Analysis and Prediction
+
 **Live Dashboard:** [Open the Streamlit App](https://banglore-air-quality.streamlit.app)
+
 End-to-end data analysis, SQLite querying, next-day `PM2.5` forecasting, and an interactive Streamlit dashboard built from Central Pollution Control Board (CPCB) 24-hour daily readings for the **BTM Layout, Bengaluru** monitoring station (2024).
 
 ## Project Highlights & Data-Quality Catches
@@ -49,7 +51,7 @@ Querying the cleaned table with `COUNT("PM2.5")` alongside `AVG` exposes missing
 ## How to Run Locally
 
 ```bash
-git clone [https://github.com/pavanbindhu225-ops/air-quality-analysis.git](https://github.com/pavanbindhu225-ops/air-quality-analysis.git)
+git clone https://github.com/pavanbindhu225-ops/air-quality-analysis.git
 cd air-quality-analysis
 python -m venv venv
 source venv/Scripts/activate   # Windows Git Bash
