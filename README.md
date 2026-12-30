@@ -51,13 +51,7 @@ Querying the cleaned table with `COUNT("PM2.5")` alongside `AVG` exposes missing
 ## How to Run Locally
 
 ```bash
-git clone [https://github.com/pavanbindhu225-ops/air-quality-analysis.git](https://github.com/pavanbindhu225-ops/air-quality-analysis.git)
-cd air-quality-analysis
-python -m venv venv
-source venv/Scripts/activate   # Windows Git Bash
-pip install -r requirements.txt
-streamlit run app.py
-```
+git clone https://github.com/pavanbindhu225-ops/air-quality-analysis.git
 
 ## Planned Improvements
 
